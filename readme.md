@@ -2,14 +2,20 @@
 
 > 若有修改，在 mkdocs.yml 內調整 nav  
 > 若準備上傳 github（在 PowerShell 執行）  
->> cd C:\laragon\www\jingdian  
->> mkdocs gh-deploy  
->> git add .  
->> git commit -m "新增文章：詩經大雅"  
->> git push  
+>> cd C:\laragon\www\jingdian
+
+>> mkdocs gh-deploy
+
+>> git add .
+
+>> git commit -m "新增文章：詩經大雅蕩"
+
+>> git push
+
 > 若打算在本地測試  
->>（啟動本地服務器）mkdocs serve  
->> 瀏覽器運行 http://127.0.0.1:8000/  
+>>（啟動本地服務器）mkdocs serve
+  
+>> 瀏覽器運行 http://127.0.0.1:8000/
 
 ---
 

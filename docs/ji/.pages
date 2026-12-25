@@ -1,3 +1,7 @@
 nav:
   - index.md
-  - 楚辭: chu_ci
+  - 楚辭類: chu_ci
+  - 別集類: bie_ji
+  - 總集類: zong_ji
+  - 詩文評類: shi_wen_ping
+  - 詞曲類: ci_qu
